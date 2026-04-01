@@ -1,0 +1,28 @@
+node_modules/
+npm-debug.log*
+.env
+.env.local
+.env.*.local
+dist/
+build/
+.DS_Store
+coverage/
+/.vscode/
+logs/
+*.log
+pids/
+*.pid
+*.seed
+*.tgz
+/.sass-cache
+/.cache
+/.idea/
+/.history/
+Thumbs.db
+
+# Ignore OS files
+Desktop.ini
+ehthumbs.db
+
+# OneDrive temporary files
+~$*
