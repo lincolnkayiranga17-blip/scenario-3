@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page">
+        <section class="hero">
+            <p class="eyebrow">CWSMS</p>
+        </section>
+
+        <section class="panel">
+            <div class="form-header">
+                <div>
+                    <h2 id="formTitle">Add a Car</h2>
+                    <p id="formSubtitle" class="subtle-text">Create a new record in the Car table.</p>
+                </div>
+                <button id="cancelEditButton" type="button" class="secondary hidden">Cancel Edit</button>
+            </div>
+            <form id="carForm" class="car-form">
+                <label>
+                    <span>Plate Number</span>
+                    <input type="text" id="PlateNumber" name="PlateNumber" required>
+                </label>
+                <label>
+                    <span>Car Type</span>
+                    <input type="text" id="CarType" name="CarType" required>
+                </label>
+                <label>
+                    <span>Car Size</span>
+                    <input type="text" id="CarSize" name="CarSize" required>
+                </label>
+                <label>
+                    <span>Driver Name</span>
+                    <input type="text" id="DriverName" name="DriverName" required>
+                </label>
+                <label>
+                    <span>Phone Number</span>
+                    <input type="text" id="PhoneNumber" name="PhoneNumber" required>
+                </label>
+                <button type="submit" id="submitButton">Add Car</button>
+            </form>
+            <p id="message" class="message" aria-live="polite"></p>
+        </section>
+
+        <section class="panel">
+            <div class="table-header">
+                <h2>Car List</h2>
+                <button id="refreshButton" type="button" class="secondary">Refresh</button>
+            </div>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Plate Number</th>
+                            <th>Car Type</th>
+                            <th>Car Size</th>
+                            <th>Driver Name</th>
+                            <th>Phone Number</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="carTableBody"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
